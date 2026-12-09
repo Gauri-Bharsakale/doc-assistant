@@ -1,0 +1,1124 @@
+[
+  {
+    "taskId": "task_6974cfaade62",
+    "sessionId": "session_bb65943f",
+    "query": "Compare FY2025 revenue and NRR across NovaCloud, VertexAI Systems, and Meridian FinTech. Calculate the revenue difference between Meridian FinTech and VertexAI Systems.",
+    "selectedDocumentIds": [],
+    "status": "completed",
+    "iteration": 1,
+    "maxIterations": 3,
+    "stages": [
+      {
+        "key": "task_analysis",
+        "label": "Task Analysis",
+        "status": "completed",
+        "description": "Classified as \"comparison\" task (4 planned steps)",
+        "sources": [],
+        "startedAt": "2026-12-09T08:56:38.753Z",
+        "completedAt": "2026-12-09T08:56:43.842Z",
+        "durationMs": 5089
+      },
+      {
+        "key": "research_planning",
+        "label": "Research Planning",
+        "status": "completed",
+        "description": "3 search queries planned: Retrieve FY2025 revenue and Net Revenue Retention (NRR) metrics from the FY2025 reports for NovaCloud, VertexAI Systems, and Meridian FinTech. -> Extract and verify the exact revenue and NRR figures along with their document citations for all three companies. -> Use numerical calculation tools to compute the revenue difference between Meridian FinTech and VertexAI Systems.",
+        "sources": [],
+        "startedAt": "2026-12-09T08:56:43.842Z",
+        "completedAt": "2026-12-09T08:56:43.842Z",
+        "durationMs": 12
+      },
+      {
+        "key": "document_retrieval",
+        "label": "Document Retrieval",
+        "status": "completed",
+        "description": "Retrieved 7 unique chunks across 7 document-page references",
+        "sources": [
+          {
+            "documentName": "VertexAI_Systems_FY2025_Report.txt",
+            "pageNumber": 2,
+            "score": 0.8612
+          },
+          {
+            "documentName": "Meridian_FinTech_FY2025_Report.txt",
+            "pageNumber": 1,
+            "score": 0.8403
+          },
+          {
+            "documentName": "NovaCloud_FY2025_Report.txt",
+            "pageNumber": 2,
+            "score": 0.8242
+          },
+          {
+            "documentName": "NovaCloud_FY2025_Report.txt",
+            "pageNumber": 3,
+            "score": 0.7571
+          },
+          {
+            "documentName": "Meridian_FinTech_FY2025_Report.txt",
+            "pageNumber": 2,
+            "score": 0.7257
+          },
+          {
+            "documentName": "VertexAI_Systems_FY2025_Report.txt",
+            "pageNumber": 1,
+            "score": 0.7192
+          },
+          {
+            "documentName": "NovaCloud_FY2025_Report.txt",
+            "pageNumber": 1,
+            "score": 0.7138
+          }
+        ],
+        "startedAt": "2026-12-09T08:56:43.843Z",
+        "completedAt": "2026-12-09T08:56:45.062Z",
+        "durationMs": 1219
+      },
+      {
+        "key": "information_analysis",
+        "label": "Information Analysis",
+        "status": "completed",
+        "description": "Extracted 7 findings, 0 contradictions, 4 tool actions",
+        "sources": [
+          {
+            "documentName": "VertexAI_Systems_FY2025_Report.txt",
+            "pageNumber": 2,
+            "score": 0.8612
+          },
+          {
+            "documentName": "Meridian_FinTech_FY2025_Report.txt",
+            "pageNumber": 1,
+            "score": 0.8403
+          },
+          {
+            "documentName": "NovaCloud_FY2025_Report.txt",
+            "pageNumber": 2,
+            "score": 0.8242
+          },
+          {
+            "documentName": "NovaCloud_FY2025_Report.txt",
+            "pageNumber": 3,
+            "score": 0.7571
+          },
+          {
+            "documentName": "Meridian_FinTech_FY2025_Report.txt",
+            "pageNumber": 2,
+            "score": 0.7257
+          },
+          {
+            "documentName": "VertexAI_Systems_FY2025_Report.txt",
+            "pageNumber": 1,
+            "score": 0.7192
+          },
+          {
+            "documentName": "NovaCloud_FY2025_Report.txt",
+            "pageNumber": 1,
+            "score": 0.7138
+          }
+        ],
+        "startedAt": "2026-12-09T08:56:45.063Z",
+        "completedAt": "2026-12-09T08:56:59.696Z",
+        "durationMs": 14633
+      },
+      {
+        "key": "tool_execution",
+        "label": "Tool Execution",
+        "status": "completed",
+        "description": "Executed 4 tool call(s) (4 succeeded)",
+        "sources": [
+          {
+            "documentName": "VertexAI_Systems_FY2025_Report.txt",
+            "pageNumber": 2,
+            "score": 0.8612
+          },
+          {
+            "documentName": "Meridian_FinTech_FY2025_Report.txt",
+            "pageNumber": 1,
+            "score": 0.8403
+          },
+          {
+            "documentName": "NovaCloud_FY2025_Report.txt",
+            "pageNumber": 2,
+            "score": 0.8242
+          },
+          {
+            "documentName": "NovaCloud_FY2025_Report.txt",
+            "pageNumber": 3,
+            "score": 0.7571
+          },
+          {
+            "documentName": "Meridian_FinTech_FY2025_Report.txt",
+            "pageNumber": 2,
+            "score": 0.7257
+          },
+          {
+            "documentName": "VertexAI_Systems_FY2025_Report.txt",
+            "pageNumber": 1,
+            "score": 0.7192
+          },
+          {
+            "documentName": "NovaCloud_FY2025_Report.txt",
+            "pageNumber": 1,
+            "score": 0.7138
+          }
+        ],
+        "startedAt": "2026-12-09T08:56:59.696Z",
+        "completedAt": "2026-12-09T08:56:59.699Z",
+        "durationMs": 3
+      },
+      {
+        "key": "evidence_verification",
+        "label": "Evidence Verification",
+        "status": "completed",
+        "description": "Verified 7 claims · Citation validity 100%",
+        "sources": [
+          {
+            "documentName": "VertexAI_Systems_FY2025_Report.txt",
+            "pageNumber": 2,
+            "score": 0.8612
+          },
+          {
+            "documentName": "Meridian_FinTech_FY2025_Report.txt",
+            "pageNumber": 1,
+            "score": 0.8403
+          },
+          {
+            "documentName": "NovaCloud_FY2025_Report.txt",
+            "pageNumber": 2,
+            "score": 0.8242
+          },
+          {
+            "documentName": "NovaCloud_FY2025_Report.txt",
+            "pageNumber": 3,
+            "score": 0.7571
+          },
+          {
+            "documentName": "Meridian_FinTech_FY2025_Report.txt",
+            "pageNumber": 2,
+            "score": 0.7257
+          },
+          {
+            "documentName": "VertexAI_Systems_FY2025_Report.txt",
+            "pageNumber": 1,
+            "score": 0.7192
+          },
+          {
+            "documentName": "NovaCloud_FY2025_Report.txt",
+            "pageNumber": 1,
+            "score": 0.7138
+          }
+        ],
+        "startedAt": "2026-12-09T08:56:59.700Z",
+        "completedAt": "2026-12-09T08:57:05.767Z",
+        "durationMs": 6067
+      },
+      {
+        "key": "final_response",
+        "label": "Final Response",
+        "status": "completed",
+        "description": "Generated structured report with 8 findings and 7 page citations",
+        "sources": [
+          {
+            "documentName": "VertexAI_Systems_FY2025_Report.txt",
+            "pageNumber": 2,
+            "score": 0.8612
+          },
+          {
+            "documentName": "Meridian_FinTech_FY2025_Report.txt",
+            "pageNumber": 1,
+            "score": 0.8403
+          },
+          {
+            "documentName": "NovaCloud_FY2025_Report.txt",
+            "pageNumber": 2,
+            "score": 0.8242
+          },
+          {
+            "documentName": "NovaCloud_FY2025_Report.txt",
+            "pageNumber": 3,
+            "score": 0.7571
+          },
+          {
+            "documentName": "Meridian_FinTech_FY2025_Report.txt",
+            "pageNumber": 2,
+            "score": 0.7257
+          },
+          {
+            "documentName": "VertexAI_Systems_FY2025_Report.txt",
+            "pageNumber": 1,
+            "score": 0.7192
+          },
+          {
+            "documentName": "NovaCloud_FY2025_Report.txt",
+            "pageNumber": 1,
+            "score": 0.7138
+          }
+        ],
+        "startedAt": "2026-12-09T08:57:05.768Z",
+        "completedAt": "2026-12-09T08:58:08.879Z",
+        "durationMs": 63111
+      }
+    ],
+    "retrievedChunks": [
+      {
+        "chunkId": "21a61db27a4e66bd",
+        "documentId": "doc_804b59f9e2",
+        "documentName": "VertexAI_Systems_FY2025_Report.txt",
+        "pageNumber": 2,
+        "chunkIndex": 1,
+        "text": "3. Compute Infrastructure & Research Spend\nGPU cluster leasing, interconnect fabric, and cloud compute spend totaled $27.8 million in FY2025. VertexAI Systems invested 28.5% of total revenue—or $26.96 million—into R&D, primarily targeting quantized inference kernels and multi-tenant retrieval pipelines.\n\nEnterprise Net Revenue Retention (NRR) reached 131% in FY2025, supported by expansion in healthcare and legal document automation contracts. Core platform gross margin was 66.8%.",
+        "score": 0.8612,
+        "semanticScore": 0.8072,
+        "lexicalScore": 1,
+        "matchedQuery": "VertexAI Systems FY2025 revenue Net Revenue Retention NRR"
+      },
+      {
+        "chunkId": "dd9b119f69de38e0",
+        "documentId": "doc_6f17590453",
+        "documentName": "Meridian_FinTech_FY2025_Report.txt",
+        "pageNumber": 1,
+        "chunkIndex": 0,
+        "text": "MERIDIAN FINTECH CORP.\nFY2025 ANNUAL SHAREHOLDER & OPERATIONS REPORT\nFiscal Year Ended December 31, 2025\n\n1. Revenue & Profitability Overview\nMeridian FinTech Corp. reported FY2025 revenue of $215.0 million, growing 8.3% year-over-year from $198.5 million in FY2024. Operating income totaled $53.32 million, achieving an industry-leading operating margin of 24.8%. Total headcount across North America and EMEA stood at 980 employees at year-end.\n\n2. Market Concentration\nNorth America accounted for 79% of Meridian FinTech's total ARR in FY2025, with EMEA representing 17% and Latin America 4%. Net Revenue Retention (NRR) across institutional treasury clients was 112%.",
+        "score": 0.8403,
+        "semanticScore": 0.7782,
+        "lexicalScore": 1,
+        "matchedQuery": "Meridian FinTech FY2025 revenue Net Revenue Retention NRR"
+      },
+      {
+        "chunkId": "a7499a44542d976a",
+        "documentId": "doc_f95c90db1a",
+        "documentName": "NovaCloud_FY2025_Report.txt",
+        "pageNumber": 2,
+        "chunkIndex": 1,
+        "text": "3. Infrastructure, R&D Investment & Unit Economics\nTotal cloud infrastructure and bare-metal colocation spend for FY2025 was $31.2 million, driven by multi-region Kubernetes cluster expansion in Virginia, Frankfurt, and Tokyo. Research and Development (R&D) investment represented 22.0% of total revenue, or $32.65 million, focused on automated workload scheduling and zero-trust storage encryption.\n\nCustomer Net Revenue Retention (NRR) stood at 124% across enterprise accounts with >$100,000 ACV. Average gross margin across core managed database services was 74.2%.",
+        "score": 0.8242,
+        "semanticScore": 0.7558,
+        "lexicalScore": 1,
+        "matchedQuery": "NovaCloud FY2025 revenue Net Revenue Retention NRR"
+      },
+      {
+        "chunkId": "35578163183854b6",
+        "documentId": "doc_f95c90db1a",
+        "documentName": "NovaCloud_FY2025_Report.txt",
+        "pageNumber": 3,
+        "chunkIndex": 2,
+        "text": "4. Security Compliance, Audit Retention & Outlook\nNovaCloud maintains ISO 27001 and SOC 2 Type II certifications. Under current enterprise contract terms, NovaCloud retains tenant audit and access logs for a standard window of 36 months.\n\nKey operational risks noted for FY2026 include rising egress bandwidth costs and longer procurement cycles among European financial institutions. Management projects FY2026 revenue guidance between $182.0 million and $190.0 million.",
+        "score": 0.7571,
+        "semanticScore": 0.7738,
+        "lexicalScore": 0.7143,
+        "matchedQuery": "NovaCloud FY2025 revenue Net Revenue Retention NRR"
+      },
+      {
+        "chunkId": "d36c24e1d6dc0910",
+        "documentId": "doc_6f17590453",
+        "documentName": "Meridian_FinTech_FY2025_Report.txt",
+        "pageNumber": 2,
+        "chunkIndex": 1,
+        "text": "3. Technology Infrastructure & R&D Allocation\nCloud infrastructure spend across primary payment clearing and ledger workloads was $19.4 million in FY2025, reflecting high workload predictability and long-term reserved capacity discounts. Research and Development (R&D) expenditure totaled $30.10 million, representing 14.0% of total revenue.\n\n4. Regulatory Posture\nMeridian FinTech completed its annual SOC 2 Type II examination and achieved PCI-DSS v4.0 compliance certification in Q3 2025 without material findings.",
+        "score": 0.7257,
+        "semanticScore": 0.7649,
+        "lexicalScore": 0.625,
+        "matchedQuery": "Meridian FinTech FY2025 revenue Net Revenue Retention NRR"
+      },
+      {
+        "chunkId": "773a72a7cedb0b69",
+        "documentId": "doc_804b59f9e2",
+        "documentName": "VertexAI_Systems_FY2025_Report.txt",
+        "pageNumber": 1,
+        "chunkIndex": 0,
+        "text": "VERTEXAI SYSTEMS LTD.\nFY2025 ANNUAL PERFORMANCE & ENGINEERING REPORT\nFiscal Year Ended December 31, 2025\n\n1. Financial Highlights\nVertexAI Systems Ltd. generated $94.6 million in FY2025 revenue, up 55.1% from $61.0 million in FY2024. Operating profit was $10.60 million, yielding an operating margin of 11.2% as the company prioritized model serving expansion over short-term margin expansion. Cash and short-term equivalents ended FY2025 at $54.3 million.\n\n2. Organization & Geographic Footprint\nTotal headcount reached 415 full-time employees as of December 31, 2025. Unlike North America-heavy peers, Europe and the United Kingdom represent VertexAI Systems' largest commercial market at 52% of ARR, with North America contributing 39% and Asia-Pacific 9%.",
+        "score": 0.7192,
+        "semanticScore": 0.7559,
+        "lexicalScore": 0.625,
+        "matchedQuery": "VertexAI Systems FY2025 revenue Net Revenue Retention NRR"
+      },
+      {
+        "chunkId": "e08e414954246c32",
+        "documentId": "doc_f95c90db1a",
+        "documentName": "NovaCloud_FY2025_Report.txt",
+        "pageNumber": 1,
+        "chunkIndex": 0,
+        "text": "NOVACLOUD INFRASTRUCTURE INC.\nFY2025 ANNUAL FINANCIAL & OPERATIONAL REPORT\nFiscal Year Ended December 31, 2025\n\n1. Executive Financial Summary\nNovaCloud Infrastructure Inc. closed FY2025 with total annual revenue of $148.4 million, representing a 32.5% year-over-year increase compared to $112.0 million in FY2024. Operating income reached $27.45 million, delivering an operating margin of 18.5% (up 210 basis points from 16.4% in FY2024). Free cash flow totaled $21.9 million at year-end.\n\n2. Workforce & Regional Distribution\nAt the end of Q4 FY2025, NovaCloud employed 640 full-time employees across engineering, product, and go-to-market teams. Annual Recurring Revenue (ARR) remains concentrated in North America, which accounts for 68% of total ARR, followed by Europe at 24% and Asia-Pacific at 8%.",
+        "score": 0.7138,
+        "semanticScore": 0.7692,
+        "lexicalScore": 0.5714,
+        "matchedQuery": "NovaCloud FY2025 revenue Net Revenue Retention NRR"
+      }
+    ],
+    "toolResults": [
+      {
+        "tool": "calculator",
+        "purpose": "Calculate the FY2025 revenue difference between Meridian FinTech ($215.0 million) and VertexAI Systems ($94.6 million).",
+        "arguments": {
+          "expression": "215.0 - 94.6",
+          "unit": "$ million"
+        },
+        "status": "completed",
+        "output": {
+          "expression": "215.0 - 94.6",
+          "result": 120.4,
+          "unit": "$ million"
+        },
+        "durationMs": 1
+      },
+      {
+        "tool": "data_analysis",
+        "purpose": "Analyze FY2025 revenue distribution across Meridian FinTech, NovaCloud, and VertexAI Systems.",
+        "arguments": {
+          "records": [
+            {
+              "label": "Meridian FinTech",
+              "value": 215,
+              "source": "Meridian_FinTech_FY2025_Report.txt p.1"
+            },
+            {
+              "label": "NovaCloud",
+              "value": 148.4,
+              "source": "NovaCloud_FY2025_Report.txt p.1"
+            },
+            {
+              "label": "VertexAI Systems",
+              "value": 94.6,
+              "source": "VertexAI_Systems_FY2025_Report.txt p.1"
+            }
+          ]
+        },
+        "status": "completed",
+        "output": {
+          "count": 3,
+          "sum": 458,
+          "mean": 152.6667,
+          "median": 148.4,
+          "min": {
+            "label": "VertexAI Systems",
+            "value": 94.6,
+            "source": "VertexAI_Systems_FY2025_Report.txt p.1"
+          },
+          "max": {
+            "label": "Meridian FinTech",
+            "value": 215,
+            "source": "Meridian_FinTech_FY2025_Report.txt p.1"
+          },
+          "spread": 120.4,
+          "spreadPct": 127.27,
+          "rankedDescending": [
+            {
+              "label": "Meridian FinTech",
+              "value": 215,
+              "source": "Meridian_FinTech_FY2025_Report.txt p.1"
+            },
+            {
+              "label": "NovaCloud",
+              "value": 148.4,
+              "source": "NovaCloud_FY2025_Report.txt p.1"
+            },
+            {
+              "label": "VertexAI Systems",
+              "value": 94.6,
+              "source": "VertexAI_Systems_FY2025_Report.txt p.1"
+            }
+          ],
+          "pairwiseDeltas": [
+            {
+              "from": "Meridian FinTech",
+              "to": "NovaCloud",
+              "difference": -66.6,
+              "pctDifference": -30.98
+            },
+            {
+              "from": "NovaCloud",
+              "to": "VertexAI Systems",
+              "difference": -53.8,
+              "pctDifference": -36.25
+            }
+          ]
+        },
+        "durationMs": 0
+      },
+      {
+        "tool": "data_analysis",
+        "purpose": "Analyze FY2025 Net Revenue Retention (NRR) across VertexAI Systems, NovaCloud, and Meridian FinTech.",
+        "arguments": {
+          "records": [
+            {
+              "label": "VertexAI Systems",
+              "value": 131,
+              "source": "VertexAI_Systems_FY2025_Report.txt p.2"
+            },
+            {
+              "label": "NovaCloud",
+              "value": 124,
+              "source": "NovaCloud_FY2025_Report.txt p.2"
+            },
+            {
+              "label": "Meridian FinTech",
+              "value": 112,
+              "source": "Meridian_FinTech_FY2025_Report.txt p.1"
+            }
+          ]
+        },
+        "status": "completed",
+        "output": {
+          "count": 3,
+          "sum": 367,
+          "mean": 122.3333,
+          "median": 124,
+          "min": {
+            "label": "Meridian FinTech",
+            "value": 112,
+            "source": "Meridian_FinTech_FY2025_Report.txt p.1"
+          },
+          "max": {
+            "label": "VertexAI Systems",
+            "value": 131,
+            "source": "VertexAI_Systems_FY2025_Report.txt p.2"
+          },
+          "spread": 19,
+          "spreadPct": 16.96,
+          "rankedDescending": [
+            {
+              "label": "VertexAI Systems",
+              "value": 131,
+              "source": "VertexAI_Systems_FY2025_Report.txt p.2"
+            },
+            {
+              "label": "NovaCloud",
+              "value": 124,
+              "source": "NovaCloud_FY2025_Report.txt p.2"
+            },
+            {
+              "label": "Meridian FinTech",
+              "value": 112,
+              "source": "Meridian_FinTech_FY2025_Report.txt p.1"
+            }
+          ],
+          "pairwiseDeltas": [
+            {
+              "from": "VertexAI Systems",
+              "to": "NovaCloud",
+              "difference": -7,
+              "pctDifference": -5.34
+            },
+            {
+              "from": "NovaCloud",
+              "to": "Meridian FinTech",
+              "difference": -12,
+              "pctDifference": -9.68
+            }
+          ]
+        },
+        "durationMs": 0
+      },
+      {
+        "tool": "document_comparison",
+        "purpose": "Build a structured comparison of FY2025 Revenue and NRR across NovaCloud, VertexAI Systems, and Meridian FinTech.",
+        "arguments": {
+          "dimensions": [
+            "FY2025 Revenue",
+            "FY2025 Net Revenue Retention (NRR)",
+            "NRR Segment Scope"
+          ]
+        },
+        "status": "completed",
+        "output": {
+          "documentsCompared": [
+            "VertexAI_Systems_FY2025_Report.txt",
+            "Meridian_FinTech_FY2025_Report.txt",
+            "NovaCloud_FY2025_Report.txt"
+          ],
+          "matrix": [
+            {
+              "dimension": "FY2025 Revenue",
+              "documents": {
+                "VertexAI_Systems_FY2025_Report.txt": {
+                  "excerpts": [
+                    "3. Compute Infrastructure & Research Spend\nGPU cluster leasing, interconnect fabric, and cloud compute spend totaled $27.8 million in FY2025. VertexAI Systems invested 28.5% of total revenue—or $26.96 million—into R&D, primarily targeting quantized inference kernels and multi-tenant retrieval pipelines.\n\nEnterprise Net",
+                    "VERTEXAI SYSTEMS LTD.\nFY2025 ANNUAL PERFORMANCE & ENGINEERING REPORT\nFiscal Year Ended December 31, 2025\n\n1. Financial Highlights\nVertexAI Systems Ltd. generated $94.6 million in FY2025 revenue, up 55.1% from $61.0 million in FY2024. Operating profit was $10.60 million, yielding an operating margin of 11.2% as the comp"
+                  ],
+                  "pages": [
+                    1,
+                    2
+                  ]
+                },
+                "Meridian_FinTech_FY2025_Report.txt": {
+                  "excerpts": [
+                    "MERIDIAN FINTECH CORP.\nFY2025 ANNUAL SHAREHOLDER & OPERATIONS REPORT\nFiscal Year Ended December 31, 2025\n\n1. Revenue & Profitability Overview\nMeridian FinTech Corp. reported FY2025 revenue of $215.0 million, growing 8.3% year-over-year from $198.5 million in FY2024. Operating income totaled $53.32 million, achieving an",
+                    "3. Technology Infrastructure & R&D Allocation\nCloud infrastructure spend across primary payment clearing and ledger workloads was $19.4 million in FY2025, reflecting high workload predictability and long-term reserved capacity discounts. Research and Development (R&D) expenditure totaled $30.10 million, representing 14"
+                  ],
+                  "pages": [
+                    1,
+                    2
+                  ]
+                },
+                "NovaCloud_FY2025_Report.txt": {
+                  "excerpts": [
+                    "3. Infrastructure, R&D Investment & Unit Economics\nTotal cloud infrastructure and bare-metal colocation spend for FY2025 was $31.2 million, driven by multi-region Kubernetes cluster expansion in Virginia, Frankfurt, and Tokyo. Research and Development (R&D) investment represented 22.0% of total revenue, or $32.65 milli",
+                    "4. Security Compliance, Audit Retention & Outlook\nNovaCloud maintains ISO 27001 and SOC 2 Type II certifications. Under current enterprise contract terms, NovaCloud retains tenant audit and access logs for a standard window of 36 months.\n\nKey operational risks noted for FY2026 include rising egress bandwidth costs and "
+                  ],
+                  "pages": [
+                    2,
+                    3
+                  ]
+                }
+              }
+            },
+            {
+              "dimension": "FY2025 Net Revenue Retention (NRR)",
+              "documents": {
+                "VertexAI_Systems_FY2025_Report.txt": {
+                  "excerpts": [
+                    "3. Compute Infrastructure & Research Spend\nGPU cluster leasing, interconnect fabric, and cloud compute spend totaled $27.8 million in FY2025. VertexAI Systems invested 28.5% of total revenue—or $26.96 million—into R&D, primarily targeting quantized inference kernels and multi-tenant retrieval pipelines.\n\nEnterprise Net",
+                    "VERTEXAI SYSTEMS LTD.\nFY2025 ANNUAL PERFORMANCE & ENGINEERING REPORT\nFiscal Year Ended December 31, 2025\n\n1. Financial Highlights\nVertexAI Systems Ltd. generated $94.6 million in FY2025 revenue, up 55.1% from $61.0 million in FY2024. Operating profit was $10.60 million, yielding an operating margin of 11.2% as the comp"
+                  ],
+                  "pages": [
+                    1,
+                    2
+                  ]
+                },
+                "Meridian_FinTech_FY2025_Report.txt": {
+                  "excerpts": [
+                    "MERIDIAN FINTECH CORP.\nFY2025 ANNUAL SHAREHOLDER & OPERATIONS REPORT\nFiscal Year Ended December 31, 2025\n\n1. Revenue & Profitability Overview\nMeridian FinTech Corp. reported FY2025 revenue of $215.0 million, growing 8.3% year-over-year from $198.5 million in FY2024. Operating income totaled $53.32 million, achieving an",
+                    "3. Technology Infrastructure & R&D Allocation\nCloud infrastructure spend across primary payment clearing and ledger workloads was $19.4 million in FY2025, reflecting high workload predictability and long-term reserved capacity discounts. Research and Development (R&D) expenditure totaled $30.10 million, representing 14"
+                  ],
+                  "pages": [
+                    1,
+                    2
+                  ]
+                },
+                "NovaCloud_FY2025_Report.txt": {
+                  "excerpts": [
+                    "3. Infrastructure, R&D Investment & Unit Economics\nTotal cloud infrastructure and bare-metal colocation spend for FY2025 was $31.2 million, driven by multi-region Kubernetes cluster expansion in Virginia, Frankfurt, and Tokyo. Research and Development (R&D) investment represented 22.0% of total revenue, or $32.65 milli",
+                    "4. Security Compliance, Audit Retention & Outlook\nNovaCloud maintains ISO 27001 and SOC 2 Type II certifications. Under current enterprise contract terms, NovaCloud retains tenant audit and access logs for a standard window of 36 months.\n\nKey operational risks noted for FY2026 include rising egress bandwidth costs and "
+                  ],
+                  "pages": [
+                    2,
+                    3
+                  ]
+                }
+              }
+            },
+            {
+              "dimension": "NRR Segment Scope",
+              "documents": {
+                "VertexAI_Systems_FY2025_Report.txt": {
+                  "excerpts": [
+                    "3. Compute Infrastructure & Research Spend\nGPU cluster leasing, interconnect fabric, and cloud compute spend totaled $27.8 million in FY2025. VertexAI Systems invested 28.5% of total revenue—or $26.96 million—into R&D, primarily targeting quantized inference kernels and multi-tenant retrieval pipelines.\n\nEnterprise Net"
+                  ],
+                  "pages": [
+                    2
+                  ]
+                },
+                "Meridian_FinTech_FY2025_Report.txt": {
+                  "excerpts": [
+                    "MERIDIAN FINTECH CORP.\nFY2025 ANNUAL SHAREHOLDER & OPERATIONS REPORT\nFiscal Year Ended December 31, 2025\n\n1. Revenue & Profitability Overview\nMeridian FinTech Corp. reported FY2025 revenue of $215.0 million, growing 8.3% year-over-year from $198.5 million in FY2024. Operating income totaled $53.32 million, achieving an"
+                  ],
+                  "pages": [
+                    1
+                  ]
+                },
+                "NovaCloud_FY2025_Report.txt": {
+                  "excerpts": [
+                    "3. Infrastructure, R&D Investment & Unit Economics\nTotal cloud infrastructure and bare-metal colocation spend for FY2025 was $31.2 million, driven by multi-region Kubernetes cluster expansion in Virginia, Frankfurt, and Tokyo. Research and Development (R&D) investment represented 22.0% of total revenue, or $32.65 milli"
+                  ],
+                  "pages": [
+                    2
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "durationMs": 0
+      }
+    ],
+    "createdAt": "2026-12-09T08:56:38.745Z",
+    "updatedAt": "2026-12-09T08:58:08.880Z",
+    "taskAnalysis": {
+      "category": "comparison",
+      "steps": [
+        "Retrieve FY2025 revenue and Net Revenue Retention (NRR) metrics from the FY2025 reports for NovaCloud, VertexAI Systems, and Meridian FinTech.",
+        "Extract and verify the exact revenue and NRR figures along with their document citations for all three companies.",
+        "Use numerical calculation tools to compute the revenue difference between Meridian FinTech and VertexAI Systems.",
+        "Compile a structured comparison of FY2025 revenue and NRR across the three companies and report the calculated revenue difference."
+      ],
+      "requiresRetrieval": true,
+      "requiresTools": true,
+      "requiresComparison": true,
+      "retrievalQueries": [
+        "NovaCloud FY2025 revenue Net Revenue Retention NRR",
+        "VertexAI Systems FY2025 revenue Net Revenue Retention NRR",
+        "Meridian FinTech FY2025 revenue Net Revenue Retention NRR"
+      ],
+      "reasoning": "The task asks to compare two financial metrics (FY2025 revenue and NRR) across three distinct companies and perform a numerical calculation (revenue difference between two of them). This falls under comparison, requiring document retrieval across all three FY2025 reports, cross-document comparison, and numerical calculation tools."
+    },
+    "analysis": {
+      "findings": [
+        {
+          "claim": "NovaCloud Infrastructure Inc. reported FY2025 total annual revenue of $148.4 million.",
+          "kind": "fact",
+          "citations": [
+            {
+              "documentName": "NovaCloud_FY2025_Report.txt",
+              "pageNumber": 1
+            }
+          ]
+        },
+        {
+          "claim": "NovaCloud Infrastructure Inc. reported Customer Net Revenue Retention (NRR) of 124% across enterprise accounts with >$100,000 ACV in FY2025.",
+          "kind": "fact",
+          "citations": [
+            {
+              "documentName": "NovaCloud_FY2025_Report.txt",
+              "pageNumber": 2
+            }
+          ]
+        },
+        {
+          "claim": "VertexAI Systems Ltd. generated $94.6 million in FY2025 revenue.",
+          "kind": "fact",
+          "citations": [
+            {
+              "documentName": "VertexAI_Systems_FY2025_Report.txt",
+              "pageNumber": 1
+            }
+          ]
+        },
+        {
+          "claim": "VertexAI Systems Ltd. achieved Enterprise Net Revenue Retention (NRR) of 131% in FY2025.",
+          "kind": "fact",
+          "citations": [
+            {
+              "documentName": "VertexAI_Systems_FY2025_Report.txt",
+              "pageNumber": 2
+            }
+          ]
+        },
+        {
+          "claim": "Meridian FinTech Corp. reported FY2025 revenue of $215.0 million.",
+          "kind": "fact",
+          "citations": [
+            {
+              "documentName": "Meridian_FinTech_FY2025_Report.txt",
+              "pageNumber": 1
+            }
+          ]
+        },
+        {
+          "claim": "Meridian FinTech Corp. reported Net Revenue Retention (NRR) of 112% across institutional treasury clients in FY2025.",
+          "kind": "fact",
+          "citations": [
+            {
+              "documentName": "Meridian_FinTech_FY2025_Report.txt",
+              "pageNumber": 1
+            }
+          ]
+        },
+        {
+          "claim": "Across the three companies in FY2025, revenue ranking (from highest to lowest) is Meridian FinTech, followed by NovaCloud, and then VertexAI Systems, whereas NRR ranking is inversely ordered with VertexAI Systems highest, NovaCloud second, and Meridian FinTech lowest.",
+          "kind": "interpretation",
+          "citations": [
+            {
+              "documentName": "Meridian_FinTech_FY2025_Report.txt",
+              "pageNumber": 1
+            },
+            {
+              "documentName": "NovaCloud_FY2025_Report.txt",
+              "pageNumber": 1
+            },
+            {
+              "documentName": "NovaCloud_FY2025_Report.txt",
+              "pageNumber": 2
+            },
+            {
+              "documentName": "VertexAI_Systems_FY2025_Report.txt",
+              "pageNumber": 1
+            },
+            {
+              "documentName": "VertexAI_Systems_FY2025_Report.txt",
+              "pageNumber": 2
+            }
+          ]
+        }
+      ],
+      "similarities": [
+        "All three companies reported positive Net Revenue Retention (above 100%) in FY2025, ranging from 112% to 131%.",
+        "All three companies reported FY2025 revenue and NRR metrics in their annual FY2025 reports."
+      ],
+      "differences": [
+        "FY2025 revenue differs substantially across the three companies: Meridian FinTech reported $215.0 million, NovaCloud reported $148.4 million, and VertexAI Systems reported $94.6 million.",
+        "FY2025 NRR definitions and levels differ across the companies: VertexAI Systems reported 131% Enterprise NRR, NovaCloud reported 124% NRR across enterprise accounts with >$100,000 ACV, and Meridian FinTech reported 112% NRR across institutional treasury clients."
+      ],
+      "contradictions": [],
+      "requestedTools": [
+        {
+          "tool": "calculator",
+          "purpose": "Calculate the FY2025 revenue difference between Meridian FinTech ($215.0 million) and VertexAI Systems ($94.6 million).",
+          "arguments": {
+            "expression": "215.0 - 94.6",
+            "unit": "$ million"
+          }
+        },
+        {
+          "tool": "data_analysis",
+          "purpose": "Analyze FY2025 revenue distribution across Meridian FinTech, NovaCloud, and VertexAI Systems.",
+          "arguments": {
+            "records": [
+              {
+                "label": "Meridian FinTech",
+                "value": 215,
+                "source": "Meridian_FinTech_FY2025_Report.txt p.1"
+              },
+              {
+                "label": "NovaCloud",
+                "value": 148.4,
+                "source": "NovaCloud_FY2025_Report.txt p.1"
+              },
+              {
+                "label": "VertexAI Systems",
+                "value": 94.6,
+                "source": "VertexAI_Systems_FY2025_Report.txt p.1"
+              }
+            ]
+          }
+        },
+        {
+          "tool": "data_analysis",
+          "purpose": "Analyze FY2025 Net Revenue Retention (NRR) across VertexAI Systems, NovaCloud, and Meridian FinTech.",
+          "arguments": {
+            "records": [
+              {
+                "label": "VertexAI Systems",
+                "value": 131,
+                "source": "VertexAI_Systems_FY2025_Report.txt p.2"
+              },
+              {
+                "label": "NovaCloud",
+                "value": 124,
+                "source": "NovaCloud_FY2025_Report.txt p.2"
+              },
+              {
+                "label": "Meridian FinTech",
+                "value": 112,
+                "source": "Meridian_FinTech_FY2025_Report.txt p.1"
+              }
+            ]
+          }
+        },
+        {
+          "tool": "document_comparison",
+          "purpose": "Build a structured comparison of FY2025 Revenue and NRR across NovaCloud, VertexAI Systems, and Meridian FinTech.",
+          "arguments": {
+            "dimensions": [
+              "FY2025 Revenue",
+              "FY2025 Net Revenue Retention (NRR)",
+              "NRR Segment Scope"
+            ]
+          }
+        }
+      ]
+    },
+    "verification": {
+      "isSufficient": true,
+      "verifiedClaimsCount": 7,
+      "unsupportedClaims": [],
+      "calculationChecks": [
+        {
+          "label": "Revenue difference between Meridian FinTech and VertexAI Systems (215.0 - 94.6)",
+          "verified": true,
+          "note": "215.0 - 94.6 = 120.4 ($ million), matching the cited figures in Meridian_FinTech_FY2025_Report.txt (p. 1) and VertexAI_Systems_FY2025_Report.txt (p. 1)."
+        },
+        {
+          "label": "FY2025 revenue distribution data analysis",
+          "verified": true,
+          "note": "Sum (458.0), mean (152.6667), median (148.4), spread (120.4), spreadPct (127.27%), and pairwise deltas (-66.6 / -30.98% and -53.8 / -36.25%) accurately reflect 215.0, 148.4, and 94.6."
+        },
+        {
+          "label": "FY2025 NRR distribution data analysis",
+          "verified": true,
+          "note": "Sum (367), mean (122.3333), median (124), spread (19), spreadPct (16.96%), and pairwise deltas (-7 / -5.34% and -12 / -9.68%) accurately reflect 131, 124, and 112."
+        }
+      ],
+      "missingEvidence": [],
+      "revisedQueries": [],
+      "citationValidityRate": 1
+    },
+    "report": {
+      "answerMarkdown": "## Executive Comparison: FY2025 Revenue and NRR\n\nAcross the three companies in FY2025, **Meridian FinTech Corp.** generated the highest revenue ($215.0 million) [Meridian_FinTech_FY2025_Report.txt, p. 1], followed by **NovaCloud Infrastructure Inc.** ($148.4 million) [NovaCloud_FY2025_Report.txt, p. 1], and **VertexAI Systems Ltd.** ($94.6 million) [VertexAI_Systems_FY2025_Report.txt, p. 1]. Conversely, reported Net Revenue Retention (NRR) ranked in the exact inverse order: **VertexAI Systems** led at 131% [VertexAI_Systems_FY2025_Report.txt, p. 2], **NovaCloud** ranked second at 124% [NovaCloud_FY2025_Report.txt, p. 2], and **Meridian FinTech** ranked third at 112% [Meridian_FinTech_FY2025_Report.txt, p. 1].\n\n### FY2025 Revenue & NRR Summary\n* **Meridian FinTech Corp.:** FY2025 revenue of **$215.0 million** (up 8.3% YoY from $198.5 million in FY2024) and **112% NRR** across institutional treasury clients [Meridian_FinTech_FY2025_Report.txt, p. 1].\n* **NovaCloud Infrastructure Inc.:** FY2025 total annual revenue of **$148.4 million** (up 32.5% YoY from $112.0 million in FY2024) [NovaCloud_FY2025_Report.txt, p. 1] and **124% NRR** across enterprise accounts with >$100,000 ACV [NovaCloud_FY2025_Report.txt, p. 2].\n* **VertexAI Systems Ltd.:** FY2025 revenue of **$94.6 million** (up 55.1% YoY from $61.0 million in FY2024) [VertexAI_Systems_FY2025_Report.txt, p. 1] and **131% Enterprise NRR** [VertexAI_Systems_FY2025_Report.txt, p. 2].\n\n### Revenue Difference Calculation (Meridian FinTech vs. VertexAI Systems)\n* **Meridian FinTech FY2025 Revenue:** $215.0 million [Meridian_FinTech_FY2025_Report.txt, p. 1]\n* **VertexAI Systems FY2025 Revenue:** $94.6 million [VertexAI_Systems_FY2025_Report.txt, p. 1]\n* **Difference:** `$215.0 million - $94.6 million = $120.4 million`\n* Meridian FinTech generated **$120.4 million** (127.27%) more revenue than VertexAI Systems in FY2025.\n\n### Cross-Company Analytical Observations\n* **Combined Revenue & Spread:** Combined FY2025 revenue across all three companies totaled **$458.0 million**, with a mean of **$152.67 million**, a median of **$148.4 million**, and a spread of **$120.4 million** [Meridian_FinTech_FY2025_Report.txt, p. 1; NovaCloud_FY2025_Report.txt, p. 1; VertexAI_Systems_FY2025_Report.txt, p. 1].\n* **NRR Performance & Scope Differences:** All three companies achieved net expansion above 100% (mean: **122.33%**, median: **124%**, spread: **19 percentage points**), though each disclosed NRR for a distinct customer segment rather than a uniform company-wide cohort [Meridian_FinTech_FY2025_Report.txt, p. 1; NovaCloud_FY2025_Report.txt, p. 2; VertexAI_Systems_FY2025_Report.txt, p. 2].",
+      "executiveSummary": "In FY2025, Meridian FinTech Corp. led in total revenue at $215.0 million, followed by NovaCloud Infrastructure Inc. at $148.4 million and VertexAI Systems Ltd. at $94.6 million. The revenue difference between Meridian FinTech and VertexAI Systems is $120.4 million (Meridian FinTech is 127.27% higher). In contrast, Net Revenue Retention (NRR) followed the inverse ranking: VertexAI Systems reported 131% Enterprise NRR, NovaCloud reported 124% NRR (enterprise accounts >$100,000 ACV), and Meridian FinTech reported 112% NRR (institutional treasury clients).",
+      "keyFindings": [
+        {
+          "finding": "Meridian FinTech Corp. reported FY2025 revenue of $215.0 million (growing 8.3% YoY from $198.5 million in FY2024).",
+          "evidenceType": "direct_fact",
+          "citations": [
+            {
+              "documentName": "Meridian_FinTech_FY2025_Report.txt",
+              "pageNumber": 1
+            }
+          ]
+        },
+        {
+          "finding": "NovaCloud Infrastructure Inc. reported FY2025 total annual revenue of $148.4 million (up 32.5% YoY from $112.0 million in FY2024).",
+          "evidenceType": "direct_fact",
+          "citations": [
+            {
+              "documentName": "NovaCloud_FY2025_Report.txt",
+              "pageNumber": 1
+            }
+          ]
+        },
+        {
+          "finding": "VertexAI Systems Ltd. generated $94.6 million in FY2025 revenue (up 55.1% YoY from $61.0 million in FY2024).",
+          "evidenceType": "direct_fact",
+          "citations": [
+            {
+              "documentName": "VertexAI_Systems_FY2025_Report.txt",
+              "pageNumber": 1
+            }
+          ]
+        },
+        {
+          "finding": "VertexAI Systems Ltd. achieved Enterprise Net Revenue Retention (NRR) of 131% in FY2025, supported by expansion in healthcare and legal document automation contracts.",
+          "evidenceType": "direct_fact",
+          "citations": [
+            {
+              "documentName": "VertexAI_Systems_FY2025_Report.txt",
+              "pageNumber": 2
+            }
+          ]
+        },
+        {
+          "finding": "NovaCloud Infrastructure Inc. reported Customer Net Revenue Retention (NRR) of 124% across enterprise accounts with >$100,000 ACV in FY2025.",
+          "evidenceType": "direct_fact",
+          "citations": [
+            {
+              "documentName": "NovaCloud_FY2025_Report.txt",
+              "pageNumber": 2
+            }
+          ]
+        },
+        {
+          "finding": "Meridian FinTech Corp. reported Net Revenue Retention (NRR) of 112% across institutional treasury clients in FY2025.",
+          "evidenceType": "direct_fact",
+          "citations": [
+            {
+              "documentName": "Meridian_FinTech_FY2025_Report.txt",
+              "pageNumber": 1
+            }
+          ]
+        },
+        {
+          "finding": "The FY2025 revenue difference between Meridian FinTech ($215.0 million) and VertexAI Systems ($94.6 million) is $120.4 million, representing a 127.27% spread above VertexAI Systems' revenue.",
+          "evidenceType": "computed_metric",
+          "citations": [
+            {
+              "documentName": "Meridian_FinTech_FY2025_Report.txt",
+              "pageNumber": 1
+            },
+            {
+              "documentName": "VertexAI_Systems_FY2025_Report.txt",
+              "pageNumber": 1
+            }
+          ]
+        },
+        {
+          "finding": "Across the three companies in FY2025, revenue ranking from highest to lowest (Meridian FinTech, NovaCloud, VertexAI Systems) is inversely ordered compared to reported NRR ranking (VertexAI Systems, NovaCloud, Meridian FinTech).",
+          "evidenceType": "synthesis",
+          "citations": [
+            {
+              "documentName": "Meridian_FinTech_FY2025_Report.txt",
+              "pageNumber": 1
+            },
+            {
+              "documentName": "NovaCloud_FY2025_Report.txt",
+              "pageNumber": 1
+            },
+            {
+              "documentName": "NovaCloud_FY2025_Report.txt",
+              "pageNumber": 2
+            },
+            {
+              "documentName": "VertexAI_Systems_FY2025_Report.txt",
+              "pageNumber": 1
+            },
+            {
+              "documentName": "VertexAI_Systems_FY2025_Report.txt",
+              "pageNumber": 2
+            }
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "dimension": "FY2025 Revenue",
+          "valuesByDocument": [
+            {
+              "documentName": "Meridian_FinTech_FY2025_Report.txt",
+              "value": "$215.0 million (up 8.3% YoY from $198.5 million in FY2024) [Meridian_FinTech_FY2025_Report.txt, p. 1]",
+              "pageNumber": 1
+            },
+            {
+              "documentName": "NovaCloud_FY2025_Report.txt",
+              "value": "$148.4 million (up 32.5% YoY from $112.0 million in FY2024) [NovaCloud_FY2025_Report.txt, p. 1]",
+              "pageNumber": 1
+            },
+            {
+              "documentName": "VertexAI_Systems_FY2025_Report.txt",
+              "value": "$94.6 million (up 55.1% YoY from $61.0 million in FY2024) [VertexAI_Systems_FY2025_Report.txt, p. 1]",
+              "pageNumber": 1
+            }
+          ]
+        },
+        {
+          "dimension": "FY2025 Net Revenue Retention (NRR)",
+          "valuesByDocument": [
+            {
+              "documentName": "Meridian_FinTech_FY2025_Report.txt",
+              "value": "112% [Meridian_FinTech_FY2025_Report.txt, p. 1]",
+              "pageNumber": 1
+            },
+            {
+              "documentName": "NovaCloud_FY2025_Report.txt",
+              "value": "124% [NovaCloud_FY2025_Report.txt, p. 2]",
+              "pageNumber": 2
+            },
+            {
+              "documentName": "VertexAI_Systems_FY2025_Report.txt",
+              "value": "131% [VertexAI_Systems_FY2025_Report.txt, p. 2]",
+              "pageNumber": 2
+            }
+          ]
+        },
+        {
+          "dimension": "NRR Segment Scope",
+          "valuesByDocument": [
+            {
+              "documentName": "Meridian_FinTech_FY2025_Report.txt",
+              "value": "Institutional treasury clients [Meridian_FinTech_FY2025_Report.txt, p. 1]",
+              "pageNumber": 1
+            },
+            {
+              "documentName": "NovaCloud_FY2025_Report.txt",
+              "value": "Enterprise accounts with >$100,000 ACV [NovaCloud_FY2025_Report.txt, p. 2]",
+              "pageNumber": 2
+            },
+            {
+              "documentName": "VertexAI_Systems_FY2025_Report.txt",
+              "value": "Enterprise customers (Enterprise NRR) [VertexAI_Systems_FY2025_Report.txt, p. 2]",
+              "pageNumber": 2
+            }
+          ]
+        }
+      ],
+      "calculations": [
+        {
+          "metric": "FY2025 Revenue Difference (Meridian FinTech minus VertexAI Systems)",
+          "formula": "215.0 - 94.6",
+          "result": "$120.4 million",
+          "explanation": "Subtracting VertexAI Systems' FY2025 revenue ($94.6 million) from Meridian FinTech's FY2025 revenue ($215.0 million) yields an absolute revenue difference of $120.4 million. Relative to VertexAI Systems' $94.6 million revenue base, Meridian FinTech's revenue is 127.27% higher.",
+          "sources": [
+            {
+              "documentName": "Meridian_FinTech_FY2025_Report.txt",
+              "pageNumber": 1
+            },
+            {
+              "documentName": "VertexAI_Systems_FY2025_Report.txt",
+              "pageNumber": 1
+            }
+          ]
+        },
+        {
+          "metric": "FY2025 Revenue Distribution Across the Three Companies",
+          "formula": "Sum = 215.0 + 148.4 + 94.6; Mean = 458.0 / 3; Pairwise Deltas = (148.4 - 215.0) and (94.6 - 148.4)",
+          "result": "Sum: $458.0 million; Mean: $152.67 million; Median: $148.4 million; Spread: $120.4 million (127.27%)",
+          "explanation": "Across the three firms, total combined FY2025 revenue is $458.0 million with a mean of $152.6667 million and median of $148.4 million (NovaCloud). Moving from highest to lowest revenue, NovaCloud is $66.6 million (-30.98%) below Meridian FinTech, and VertexAI Systems is $53.8 million (-36.25%) below NovaCloud.",
+          "sources": [
+            {
+              "documentName": "Meridian_FinTech_FY2025_Report.txt",
+              "pageNumber": 1
+            },
+            {
+              "documentName": "NovaCloud_FY2025_Report.txt",
+              "pageNumber": 1
+            },
+            {
+              "documentName": "VertexAI_Systems_FY2025_Report.txt",
+              "pageNumber": 1
+            }
+          ]
+        },
+        {
+          "metric": "FY2025 NRR Distribution Across the Three Companies",
+          "formula": "Mean = (131 + 124 + 112) / 3; Spread = 131 - 112; Pairwise Deltas = (124 - 131) and (112 - 124)",
+          "result": "Mean: 122.33%; Median: 124%; Spread: 19 percentage points (16.96% relative difference)",
+          "explanation": "Across the three firms, reported FY2025 NRR averages 122.3333% with a median of 124% (NovaCloud) and a range of 19 percentage points from 112% to 131%. NovaCloud's NRR is 7 percentage points (-5.34%) below VertexAI Systems, and Meridian FinTech's NRR is 12 percentage points (-9.68%) below NovaCloud.",
+          "sources": [
+            {
+              "documentName": "VertexAI_Systems_FY2025_Report.txt",
+              "pageNumber": 2
+            },
+            {
+              "documentName": "NovaCloud_FY2025_Report.txt",
+              "pageNumber": 2
+            },
+            {
+              "documentName": "Meridian_FinTech_FY2025_Report.txt",
+              "pageNumber": 1
+            }
+          ]
+        }
+      ],
+      "contradictions": [],
+      "missingInformation": [
+        "Company-wide total NRR figures encompassing all customer tiers (including non-enterprise accounts, accounts <=$100,000 ACV for NovaCloud, and non-treasury clients for Meridian FinTech) are not provided in the retrieved FY2025 report excerpts.",
+        "Underlying NRR calculation components (such as gross retention, expansion dollars, contraction, and logo churn rates) are not disclosed in the retrieved excerpts."
+      ],
+      "limitations": "Direct NRR comparisons across the three companies are constrained by differing reporting scopes: VertexAI Systems reports Enterprise NRR [VertexAI_Systems_FY2025_Report.txt, p. 2], NovaCloud reports Customer NRR specifically for enterprise accounts with >$100,000 ACV [NovaCloud_FY2025_Report.txt, p. 2], and Meridian FinTech reports NRR specifically for institutional treasury clients [Meridian_FinTech_FY2025_Report.txt, p. 1]. Additionally, the reports do not disclose standardized NRR cohort formulas.",
+      "conclusion": "Meridian FinTech Corp. is the largest of the three peers by FY2025 revenue ($215.0 million), generating $120.4 million more than VertexAI Systems Ltd. ($94.6 million), while NovaCloud Infrastructure Inc. sits in the middle at $148.4 million. Conversely, VertexAI Systems led in FY2025 Net Revenue Retention at 131% (Enterprise), followed by NovaCloud at 124% (>$100,000 ACV enterprise accounts) and Meridian FinTech at 112% (institutional treasury clients), reflecting an inverse relationship between revenue scale and reported NRR across these three FY2025 reports.",
+      "citations": [
+        {
+          "documentName": "VertexAI_Systems_FY2025_Report.txt",
+          "pageNumber": 2,
+          "excerpt": "3. Compute Infrastructure & Research Spend\nGPU cluster leasing, interconnect fabric, and cloud compute spend totaled $27.8 million in FY2025. VertexAI Systems invested 28.5% of total revenue—or $26.96 million—into R&D, primarily targeting quantized inference k",
+          "relevanceScore": 0.8612
+        },
+        {
+          "documentName": "Meridian_FinTech_FY2025_Report.txt",
+          "pageNumber": 1,
+          "excerpt": "MERIDIAN FINTECH CORP.\nFY2025 ANNUAL SHAREHOLDER & OPERATIONS REPORT\nFiscal Year Ended December 31, 2025\n\n1. Revenue & Profitability Overview\nMeridian FinTech Corp. reported FY2025 revenue of $215.0 million, growing 8.3% year-over-year from $198.5 million in F",
+          "relevanceScore": 0.8403
+        },
+        {
+          "documentName": "NovaCloud_FY2025_Report.txt",
+          "pageNumber": 2,
+          "excerpt": "3. Infrastructure, R&D Investment & Unit Economics\nTotal cloud infrastructure and bare-metal colocation spend for FY2025 was $31.2 million, driven by multi-region Kubernetes cluster expansion in Virginia, Frankfurt, and Tokyo. Research and Development (R&D) in",
+          "relevanceScore": 0.8242
+        },
+        {
+          "documentName": "NovaCloud_FY2025_Report.txt",
+          "pageNumber": 3,
+          "excerpt": "4. Security Compliance, Audit Retention & Outlook\nNovaCloud maintains ISO 27001 and SOC 2 Type II certifications. Under current enterprise contract terms, NovaCloud retains tenant audit and access logs for a standard window of 36 months.\n\nKey operational risks",
+          "relevanceScore": 0.7571
+        },
+        {
+          "documentName": "Meridian_FinTech_FY2025_Report.txt",
+          "pageNumber": 2,
+          "excerpt": "3. Technology Infrastructure & R&D Allocation\nCloud infrastructure spend across primary payment clearing and ledger workloads was $19.4 million in FY2025, reflecting high workload predictability and long-term reserved capacity discounts. Research and Developme",
+          "relevanceScore": 0.7257
+        },
+        {
+          "documentName": "VertexAI_Systems_FY2025_Report.txt",
+          "pageNumber": 1,
+          "excerpt": "VERTEXAI SYSTEMS LTD.\nFY2025 ANNUAL PERFORMANCE & ENGINEERING REPORT\nFiscal Year Ended December 31, 2025\n\n1. Financial Highlights\nVertexAI Systems Ltd. generated $94.6 million in FY2025 revenue, up 55.1% from $61.0 million in FY2024. Operating profit was $10.6",
+          "relevanceScore": 0.7192
+        },
+        {
+          "documentName": "NovaCloud_FY2025_Report.txt",
+          "pageNumber": 1,
+          "excerpt": "NOVACLOUD INFRASTRUCTURE INC.\nFY2025 ANNUAL FINANCIAL & OPERATIONAL REPORT\nFiscal Year Ended December 31, 2025\n\n1. Executive Financial Summary\nNovaCloud Infrastructure Inc. closed FY2025 with total annual revenue of $148.4 million, representing a 32.5% year-ov",
+          "relevanceScore": 0.7138
+        }
+      ]
+    },
+    "totalDurationMs": 90134
+  }
+]

@@ -1,0 +1,24 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+python-multipart==0.0.20
+requests==2.32.3
+streamlit==1.41.1
+langchain==0.3.14
+langchain-core==0.3.29
+langchain-text-splitters==0.3.4
+langchain-ollama==0.2.2
+langgraph==0.2.62
+chromadb==0.5.23
+sentence-transformers==3.3.1
+pymupdf==1.25.1
+python-docx==1.1.2
+pandas==2.2.3
+numpy==2.2.1
+reportlab==4.2.5
+python-dotenv==1.0.1
+pytest==8.3.4
+
+# Optional external LLM providers (only needed if LLM_PROVIDER is changed from "ollama")
+# langchain-openai==0.2.14
+# langchain-google-genai==2.0.8

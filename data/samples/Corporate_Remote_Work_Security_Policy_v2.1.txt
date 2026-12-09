@@ -1,0 +1,20 @@
+--- Page 1 ---
+CORPORATE REMOTE WORK & INFORMATION SECURITY POLICY
+Document ID: POL-SEC-2025-v2.1 | Effective Date: January 15, 2025
+
+Section 1. Purpose and Scope
+This policy governs remote work eligibility, endpoint security, and third-party software usage for all full-time employees, contractors, and interns.
+
+Section 2. International Remote Work Limits
+Employees may work remotely from an approved international jurisdiction for a maximum of 30 consecutive calendar days per calendar year. Any international remote work request requires written pre-approval from both the employee's Vice President (VP) and the Information Security (InfoSec) team at least 14 days prior to departure.
+
+Section 3. Endpoint Encryption and Network Controls
+All corporate laptops must enforce AES-256 full-disk encryption. Engineers and finance personnel must maintain an always-on WireGuard corporate VPN connection whenever accessing internal staging or production resources outside corporate offices.
+
+--- Page 2 ---
+Section 4. External AI & Data Handling Restrictions
+Section 4.1: Customer personally identifiable information (PII) must never leave company-controlled VPC environments.
+Section 4.2: Employees are strictly prohibited from uploading any financial records, customer contracts, or internal telemetry to third-party hosted LLM APIs. Only self-hosted internal Ollama models running inside the corporate network may process confidential or financial data.
+
+Section 5. Password & Credential Rotation
+All corporate Single Sign-On (SSO) accounts require hardware MFA tokens. In addition, corporate SSO passwords must be rotated every 90 days without exception.

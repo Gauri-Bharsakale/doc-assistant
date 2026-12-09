@@ -1,0 +1,20 @@
+--- Page 1 ---
+VERTEXAI SYSTEMS LTD.
+FY2025 ANNUAL PERFORMANCE & ENGINEERING REPORT
+Fiscal Year Ended December 31, 2025
+
+1. Financial Highlights
+VertexAI Systems Ltd. generated $94.6 million in FY2025 revenue, up 55.1% from $61.0 million in FY2024. Operating profit was $10.60 million, yielding an operating margin of 11.2% as the company prioritized model serving expansion over short-term margin expansion. Cash and short-term equivalents ended FY2025 at $54.3 million.
+
+2. Organization & Geographic Footprint
+Total headcount reached 415 full-time employees as of December 31, 2025. Unlike North America-heavy peers, Europe and the United Kingdom represent VertexAI Systems' largest commercial market at 52% of ARR, with North America contributing 39% and Asia-Pacific 9%.
+
+--- Page 2 ---
+3. Compute Infrastructure & Research Spend
+GPU cluster leasing, interconnect fabric, and cloud compute spend totaled $27.8 million in FY2025. VertexAI Systems invested 28.5% of total revenue—or $26.96 million—into R&D, primarily targeting quantized inference kernels and multi-tenant retrieval pipelines.
+
+Enterprise Net Revenue Retention (NRR) reached 131% in FY2025, supported by expansion in healthcare and legal document automation contracts. Core platform gross margin was 66.8%.
+
+--- Page 3 ---
+4. Service Reliability & Operational Risks
+VertexAI Systems guarantees a 99.95% uptime SLA for dedicated production inference endpoints. Incident post-mortems in Q3 2025 highlighted GPU supply constraints in Frankfurt availability zones as the primary operational bottleneck. No dividend was declared for FY2025 as all operating cash flow is reinvested into compute capacity.

@@ -1,0 +1,22 @@
+--- Page 1 ---
+NOVACLOUD INFRASTRUCTURE INC.
+FY2025 ANNUAL FINANCIAL & OPERATIONAL REPORT
+Fiscal Year Ended December 31, 2025
+
+1. Executive Financial Summary
+NovaCloud Infrastructure Inc. closed FY2025 with total annual revenue of $148.4 million, representing a 32.5% year-over-year increase compared to $112.0 million in FY2024. Operating income reached $27.45 million, delivering an operating margin of 18.5% (up 210 basis points from 16.4% in FY2024). Free cash flow totaled $21.9 million at year-end.
+
+2. Workforce & Regional Distribution
+At the end of Q4 FY2025, NovaCloud employed 640 full-time employees across engineering, product, and go-to-market teams. Annual Recurring Revenue (ARR) remains concentrated in North America, which accounts for 68% of total ARR, followed by Europe at 24% and Asia-Pacific at 8%.
+
+--- Page 2 ---
+3. Infrastructure, R&D Investment & Unit Economics
+Total cloud infrastructure and bare-metal colocation spend for FY2025 was $31.2 million, driven by multi-region Kubernetes cluster expansion in Virginia, Frankfurt, and Tokyo. Research and Development (R&D) investment represented 22.0% of total revenue, or $32.65 million, focused on automated workload scheduling and zero-trust storage encryption.
+
+Customer Net Revenue Retention (NRR) stood at 124% across enterprise accounts with >$100,000 ACV. Average gross margin across core managed database services was 74.2%.
+
+--- Page 3 ---
+4. Security Compliance, Audit Retention & Outlook
+NovaCloud maintains ISO 27001 and SOC 2 Type II certifications. Under current enterprise contract terms, NovaCloud retains tenant audit and access logs for a standard window of 36 months.
+
+Key operational risks noted for FY2026 include rising egress bandwidth costs and longer procurement cycles among European financial institutions. Management projects FY2026 revenue guidance between $182.0 million and $190.0 million.

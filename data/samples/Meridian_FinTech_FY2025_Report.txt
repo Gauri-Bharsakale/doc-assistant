@@ -1,0 +1,21 @@
+--- Page 1 ---
+MERIDIAN FINTECH CORP.
+FY2025 ANNUAL SHAREHOLDER & OPERATIONS REPORT
+Fiscal Year Ended December 31, 2025
+
+1. Revenue & Profitability Overview
+Meridian FinTech Corp. reported FY2025 revenue of $215.0 million, growing 8.3% year-over-year from $198.5 million in FY2024. Operating income totaled $53.32 million, achieving an industry-leading operating margin of 24.8%. Total headcount across North America and EMEA stood at 980 employees at year-end.
+
+2. Market Concentration
+North America accounted for 79% of Meridian FinTech's total ARR in FY2025, with EMEA representing 17% and Latin America 4%. Net Revenue Retention (NRR) across institutional treasury clients was 112%.
+
+--- Page 2 ---
+3. Technology Infrastructure & R&D Allocation
+Cloud infrastructure spend across primary payment clearing and ledger workloads was $19.4 million in FY2025, reflecting high workload predictability and long-term reserved capacity discounts. Research and Development (R&D) expenditure totaled $30.10 million, representing 14.0% of total revenue.
+
+4. Regulatory Posture
+Meridian FinTech completed its annual SOC 2 Type II examination and achieved PCI-DSS v4.0 compliance certification in Q3 2025 without material findings.
+
+--- Page 3 ---
+5. Risk Factors & Capital Allocation
+Key FY2025 risk disclosures emphasize interest-rate sensitivity on float income and heightened real-time fraud monitoring costs. Meridian FinTech holds $118.0 million in unrestricted cash reserves and executed $15.0 million in share repurchases during FY2025.

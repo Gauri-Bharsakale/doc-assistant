@@ -1,0 +1,6 @@
+{
+  "name": "Agentic Document Research Assistant",
+  "description": "Full-stack agentic RAG research workbench with stateful multi-node orchestration, vector retrieval, tool execution, evidence verification, PDF reporting, and evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
